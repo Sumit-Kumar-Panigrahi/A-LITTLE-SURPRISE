@@ -1,0 +1,33 @@
+{
+  "name": "a-little-birthday-surprise",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b --pretty false",
+    "generate:audio": "node scripts/generate-audio.mjs",
+    "generate:og": "node scripts/generate-og.mjs",
+    "generate:placeholders": "node scripts/generate-placeholders.mjs"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^6.0.1",
+    "@fontsource/great-vibes": "^6.0.2",
+    "@fontsource/jost": "^6.0.0",
+    "gsap": "^3.15.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@types/three": "^0.188.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "playwright-core": "^1.66.1",
+    "typescript": "~5.9.3",
+    "vite": "^8.4.6"
+  }
+}
